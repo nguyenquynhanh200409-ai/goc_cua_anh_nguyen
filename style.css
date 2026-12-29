@@ -792,3 +792,31 @@ footer {
         padding: 25px;
     }
 }
+
+/* CLUB IMAGE */
+.club-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 28px;
+    border-radius: 3px;
+    filter: saturate(0.85);
+    transition: filter 0.3s ease,
+                transform 0.3s ease;
+}
+
+.club-card {
+    overflow: hidden;
+}
+
+.club-card:hover .club-image {
+    filter: saturate(1);
+    transform: scale(1.02);
+}
+
+@media (max-width: 550px) {
+    .club-image {
+        height: 210px;
+    }
+}
